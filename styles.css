@@ -1,0 +1,11 @@
+body {
+  background-color: #1a1a1a; /* gris oscuro */
+  color: black;
+}
+body {
+  background-image: url("fondo.jpg");
+  background-size: cover; /* que cubra toda la pantalla */
+  background-repeat: no-repeat; /* que no se repita */
+  background-position: center; /* centrado */
+  color: white;
+}

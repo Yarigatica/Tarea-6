@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sobre Tim Burton</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Sobre Tim Burton</h1>
+      <small>Escrito por Yaritza Gatica</small>
+      <hr />
+    </header>
+
+    <nav>
+      <a href="index.html">Inicio</a> | <a href="Cine.html">Cinematografía</a> |
+      <a href="Gale.html">Galería</a>
+    </nav>
+
+    <main>
+      <h2>Biografía</h2>
+      <p>
+        Tim Burton es un director, productor y artista estadounidense nacido el
+        25 de agosto de 1958 en Burbank, California. Es conocido por su estilo
+        único, oscuro y gótico, combinado con elementos de fantasía. Desde joven
+        mostró interés por el dibujo y las historias diferentes, lo que lo llevó
+        a trabajar en animación antes de convertirse en director. Ha creado
+        películas icónicas como Edward Scissorhands, The Nightmare Before
+        Christmas y Beetlejuice. Su estilo visual lo ha convertido en uno de los
+        cineastas más reconocidos del mundo.
+      </p>
+
+      <hr />
+
+      <img src="./IMAGENES/Tim .jpg" alt="Tim Burton" />
+
+      <h2>Datos Demográficos</h2>
+      <ul>
+        <li>Edad: 65 años</li>
+        <li>Profesión: Director y artista</li>
+        <li>Especialidad: Cine gótico</li>
+        <li>Estado civil: Divorciado</li>
+        <li>Sexo: Masculino</li>
+      </ul>
+
+      <h2>Datos comportamentales</h2>
+      <ol>
+        <li>
+          <strong>Motivaciones:</strong> Expresar su creatividad, contar
+          historias diferentes y dar vida a personajes únicos.
+        </li>
+
+        <li>
+          <strong>Objetivos de vida:</strong> Seguir creando películas
+          originales y mantener su estilo artístico distintivo.
+        </li>
+
+        <li>
+          <strong>Gustos:</strong> Lo gótico, lo extraño, la animación, el arte
+          oscuro, personajes excéntricos.
+        </li>
+
+        <li>
+          <strong>Miedos:</strong> Perder su originalidad o que su estilo deje
+          de ser valorado.
+        </li>
+
+        <li>
+          <strong>Preocupaciones:</strong> La comercialización excesiva del cine
+          y la falta de creatividad en la industria.
+        </li>
+      </ol>
+      <form action="envio.html">
+        <!-- Nombre -->
+        <label for="nombre">Nombre completo:</label><br />
+        <input type="text" id="nombre" name="nombre" required /><br /><br />
+
+        <!-- Correo -->
+        <label for="correo">Correo electrónico:</label><br />
+        <input type="email" id="correo" name="correo" required /><br /><br />
+
+        <!-- Teléfono -->
+        <label for="telefono">Teléfono:</label><br />
+        <input type="tel" id="telefono" name="telefono" /><br /><br />
+
+        <!-- Tipo de queja -->
+        <label for="tipo">Tipo de queja:</label><br />
+        <select id="tipo" name="tipo">
+          <option value="servicio">Servicio</option>
+          <option value="producto">Producto</option>
+          <option value="atencion">Atención al cliente</option>
+          <option value="otro">Otro</option></select
+        ><br /><br />
+
+        <!-- Prioridad -->
+        <label>Prioridad:</label><br />
+        <input type="radio" name="prioridad" value="baja" /> Baja<br />
+        <input type="radio" name="prioridad" value="media" /> Media<br />
+        <input type="radio" name="prioridad" value="alta" /> Alta<br /><br />
+
+        <!-- Fecha -->
+        <label for="fecha">Fecha del incidente:</label><br />
+        <input type="date" id="fecha" name="fecha" /><br /><br />
+
+        <!-- Adjuntar archivo -->
+        <label for="archivo">Adjuntar evidencia:</label><br />
+        <input type="file" id="archivo" name="archivo" /><br /><br />
+
+        <!-- Comentarios -->
+        <label for="mensaje">Descripción de la queja:</label><br />
+        <textarea
+          id="mensaje"
+          name="mensaje"
+          rows="4"
+          cols="40"
+          required
+        ></textarea
+        ><br /><br />
+
+        <!-- Aceptación -->
+        <input type="checkbox" required />
+        <label>Acepto que la información es correcta</label><br /><br />
+
+        <!-- Botón -->
+        <input type="submit" value="Enviar queja" />
+      </form>
+      <form action="envio.html" method="get"></form>
+    </main>
+
+    <footer>
+      <hr />
+      <p>&copy; 2026 Mundo Tim Burton</p>
+    </footer>
+  </body>
+</html>
